@@ -9,6 +9,15 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+  <!-- LinkedIn -->
+<a href="https://www.linkedin.com/in/zahra-batool-94673a31a" target="_blank">
+  <img src="https://shields.io" alt="LinkedIn">
+</a>
+
+<!-- Email -->
+<a href="mailto:zahraishaq2004@gmail.com">
+  <img src="https://shields.io" alt="Email">
+</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
