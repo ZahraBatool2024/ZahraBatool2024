@@ -1,6 +1,9 @@
-# Zahra Batool
+<div align = "center">
+  
+  # Zahra Batool
 
 ### Artificial Intelligence | Machine Learning | Computer Vision
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+Developer;Exploring+Machine+Learning;Building+Intelligent+Solutions" />
@@ -19,8 +22,10 @@
 </p>
 
 ---
-
+<div align="center">
+  
 ## About Me
+</div>
 
 I'm a **BS Artificial Intelligence student at The Islamia University of Bahawalpur**, passionate about developing intelligent systems through machine learning, deep learning, and computer vision.
 
@@ -30,8 +35,12 @@ I enjoy transforming theoretical concepts into practical applications, exploring
 - 🧠 Exploring Machine Learning, Deep Learning and NLP.
 - 👁️ Focused on Computer Vision and AI-based healthcare solutions.
 - 🚀 Continuously learning, experimenting and building.
-
+  
+<div align="center">
+  
 ## Technical Skills
+
+</div>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,r,git,github,vscode,fastapi" />
@@ -46,22 +55,45 @@ I enjoy transforming theoretical concepts into practical applications, exploring
 **Areas:** Machine Learning · Deep Learning · Computer Vision · NLP · Data Analysis
 
 ---
-
+<div align="center">
+  
 ## Featured Projects
+</div>
 
-| Project                                                                                         | Description                                                                 |
-| ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [EmotiLens](https://github.com/ZahraBatool2024/EmotiLens)                                       | NLP-based six-class emotion classification using TF-IDF and Linear SVM.     |
-| [MaskBenchAI](https://github.com/ZahraBatool2024/MaskBenchAI)                                   | Benchmarking four deep learning architectures for face-mask classification. |
-| [PathScope](https://github.com/ZahraBatool2024/PathScope)                                       | Interactive visualization of A\* and Dijkstra's pathfinding algorithms.     |
-| [Heart Disease Classification](https://github.com/ZahraBatool2024/Heart_Disease_Classification) | Machine learning-based healthcare predictive analysis.                      |
-| [Face Mask Detection](https://github.com/ZahraBatool2024/Real-Time-Face-Mask-Detection)         | Computer vision-based face-mask detection and classification.               |
+### 🚦 Road Safety Intelligence
+An AI-powered computer vision project for analyzing road safety and identifying potential traffic risks.
 
-**Additional Work:** Near-Miss Traffic Safety Analyzer — YOLO11-based road-user detection, tracking and traffic risk analysis.
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/Road-Safety-Intelligence)
+
+### 😷 MaskBench
+A computer vision benchmarking project comparing deep learning architectures for three-class face mask classification using performance and efficiency metrics.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/face-mask-benchmark)
+
+### 🗺️ PathScope
+An interactive pathfinding visualization tool implementing A* and Dijkstra's algorithms to demonstrate intelligent route-searching and path optimization.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/PathScope)
+### 🧠 EmotiLens
+A multi-class emotion classification system that uses Natural Language Processing and machine learning to identify emotions in text.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/EmotiLens)
+
+### 📄 DocnexaAI
+An AI-powered document processing and form extraction solution designed to extract, structure, and analyze information from documents.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/DocnexaAI)
+
+### ❤️ Heart Disease Classification
+A machine learning project focused on analyzing health-related data and predicting potential heart disease risks through classification models.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZahraBatool2024/Heart-Disease-Classification)
 
 ---
-
+<div align="center">
+  
 ## GitHub Statistics
+</div>
 
 <p align="center">
   <a href="https://github.com/ZahraBatool2024">
@@ -85,8 +117,10 @@ I enjoy transforming theoretical concepts into practical applications, exploring
 </p>
 
 ---
-
+<div align="center">
+  
 ## Let's Connect
+</div>
 
 Open to learning opportunities, research discussions and collaborations in AI and emerging technologies.
 
