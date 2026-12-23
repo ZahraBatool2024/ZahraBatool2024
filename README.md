@@ -105,7 +105,7 @@ A machine learning project focused on analyzing health-related data and predicti
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZahraBatool2024&theme=tokyonight&hide_border=true&date_format=2024-2026" />
+  <img src="https://streak-stats.demolab.com?user=ZahraBatool2024&theme=tokyonight&hide_border=true&date_format=2024" />
 </p>
 
 <p align="center">
